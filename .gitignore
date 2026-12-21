@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# OS & Logs
+.DS_Store
+*.log
+
